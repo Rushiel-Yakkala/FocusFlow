@@ -1,0 +1,146 @@
+2025-09-07 19:43:23,433 - app - INFO - 🚀 Starting Nova.AI Backend v2.1.0...
+2025-09-07 19:43:24,069 - app - ERROR - ❌ Groq initialization failed: GROQ_API_KEY not found in environment
+2025-09-07 19:43:24,069 - app - ERROR - ❌ Startup failed: GROQ_API_KEY not found in environment
+2025-09-07 19:52:59,649 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 19:57:13,773 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2025-09-07 19:57:14,455 - app - ERROR -  Groq initialization failed: GROQ_API_KEY not found in environment
+2025-09-07 19:57:14,456 - app - ERROR -  Startup failed: GROQ_API_KEY not found in environment
+2025-09-07 20:00:00,309 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2025-09-07 20:00:00,946 - app - ERROR -  Groq initialization failed: GROQ_API_KEY not found in environment
+2025-09-07 20:00:00,947 - app - ERROR -  Startup failed: GROQ_API_KEY not found in environment
+2025-09-07 20:02:08,035 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2025-09-07 20:02:08,747 - app - ERROR -  Groq initialization failed: GROQ_API_KEY not found in environment
+2025-09-07 20:02:08,747 - app - ERROR -  Startup failed: GROQ_API_KEY not found in environment
+2025-09-07 20:05:05,555 - app - INFO -  Shutting down Nova.AI Backend...
+2025-09-07 20:05:05,556 - app - INFO -  Shutdown complete
+2025-09-07 20:05:07,016 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2025-09-07 20:05:08,945 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 20:05:08,958 - app - INFO -  Groq client initialized and tested successfully
+2025-09-07 20:05:08,960 - app - INFO -  Backend initialized successfully in 1.94s
+2025-09-07 20:09:15,228 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2025-09-07 20:09:21,885 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-09-07 20:09:21,889 - app - INFO -  Transcription completed in 6.80s
+2025-09-07 20:09:46,307 - app - INFO -  Generating response suggestion for 626 characters
+2025-09-07 20:09:47,001 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 20:09:47,007 - app - INFO -  Response suggestion generated in 0.70s
+2025-09-07 20:10:01,203 - app - INFO -  Generating response suggestion for 626 characters
+2025-09-07 20:10:02,017 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 20:10:02,047 - app - INFO -  Response suggestion generated in 0.84s
+2025-09-07 20:10:06,637 - app - INFO -  Generating response suggestion for 626 characters
+2025-09-07 20:10:07,340 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 20:10:07,346 - app - INFO -  Response suggestion generated in 0.71s
+2025-09-07 20:11:04,859 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2025-09-07 20:11:06,103 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-09-07 20:11:06,105 - app - INFO -  Transcription completed in 1.97s
+2025-09-07 20:11:16,826 - app - INFO -  Generating response suggestion for 869 characters
+2025-09-07 20:11:17,702 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 20:11:17,705 - app - INFO -  Response suggestion generated in 0.88s
+2025-09-07 20:11:25,309 - app - INFO -  Generating response suggestion for 869 characters
+2025-09-07 20:11:26,168 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 20:11:26,170 - app - INFO -  Response suggestion generated in 0.86s
+2025-09-07 20:11:42,432 - app - INFO -  Generating response suggestion for 869 characters
+2025-09-07 20:11:43,271 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 20:11:43,273 - app - INFO -  Response suggestion generated in 0.84s
+2025-09-07 20:11:46,232 - app - INFO -  Generating summary for 869 characters
+2025-09-07 20:11:47,255 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-07 20:11:47,264 - app - INFO -  Summary generated in 1.03s
+2025-09-07 20:12:07,761 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2025-09-07 20:12:09,409 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2025-09-07 20:12:09,411 - app - INFO -  Transcription completed in 1.72s
+2026-05-07 19:17:33,644 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2026-05-07 19:17:34,895 - app - ERROR -  Groq initialization failed: Invalid GROQ API key format
+2026-05-07 19:17:34,896 - app - ERROR -  Startup failed: Invalid GROQ API key format
+2026-05-07 19:20:29,478 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2026-05-07 19:20:29,869 - app - ERROR -  Groq initialization failed: Invalid GROQ API key format
+2026-05-07 19:20:29,869 - app - ERROR -  Startup failed: Invalid GROQ API key format
+2026-05-07 19:20:29,870 - app - INFO -  Shutting down Nova.AI Backend...
+2026-05-07 19:20:29,873 - app - INFO -  Shutdown complete
+2026-05-07 19:30:30,870 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2026-05-07 19:30:31,251 - app - ERROR -  Groq initialization failed: Invalid GROQ API key format
+2026-05-07 19:30:31,251 - app - ERROR -  Startup failed: Invalid GROQ API key format
+2026-05-07 19:32:13,986 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2026-05-07 19:32:15,559 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:15,573 - app - INFO -  Groq client initialized and tested successfully
+2026-05-07 19:32:15,573 - app - INFO -  Backend initialized successfully in 1.59s
+2026-05-07 19:32:15,808 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:32:16,284 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:32:16,286 - app - INFO -  Transcription completed in 0.57s
+2026-05-07 19:32:16,305 - app - INFO -  Generating summary for 153 characters
+2026-05-07 19:32:16,846 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:16,847 - app - INFO -  Summary generated in 0.54s
+2026-05-07 19:32:16,848 - app - INFO -  Generating response suggestion for 153 characters
+2026-05-07 19:32:17,290 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:17,291 - app - INFO -  Response suggestion generated in 0.44s
+2026-05-07 19:32:35,558 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:32:35,960 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:32:35,960 - app - INFO -  Transcription completed in 0.41s
+2026-05-07 19:32:40,030 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:32:40,368 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:32:40,369 - app - INFO -  Transcription completed in 0.35s
+2026-05-07 19:32:40,376 - app - INFO -  Generating summary for 103 characters
+2026-05-07 19:32:40,968 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:40,969 - app - INFO -  Summary generated in 0.59s
+2026-05-07 19:32:40,971 - app - INFO -  Generating response suggestion for 103 characters
+2026-05-07 19:32:41,470 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:41,479 - app - INFO -  Response suggestion generated in 0.51s
+2026-05-07 19:32:45,032 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:32:45,363 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:32:45,363 - app - INFO -  Transcription completed in 0.34s
+2026-05-07 19:32:45,375 - app - INFO -  Generating summary for 205 characters
+2026-05-07 19:32:46,180 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:46,181 - app - INFO -  Summary generated in 0.81s
+2026-05-07 19:32:46,182 - app - INFO -  Generating response suggestion for 205 characters
+2026-05-07 19:32:47,109 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:47,110 - app - INFO -  Response suggestion generated in 0.93s
+2026-05-07 19:32:50,023 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:32:50,375 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:32:50,375 - app - INFO -  Transcription completed in 0.36s
+2026-05-07 19:32:50,380 - app - INFO -  Generating summary for 278 characters
+2026-05-07 19:32:50,986 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:50,987 - app - INFO -  Summary generated in 0.61s
+2026-05-07 19:32:50,988 - app - INFO -  Generating response suggestion for 278 characters
+2026-05-07 19:32:51,558 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:51,559 - app - INFO -  Response suggestion generated in 0.57s
+2026-05-07 19:32:55,556 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:32:55,919 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:32:55,920 - app - INFO -  Transcription completed in 0.37s
+2026-05-07 19:32:55,924 - app - INFO -  Generating summary for 396 characters
+2026-05-07 19:32:56,718 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:56,719 - app - INFO -  Summary generated in 0.79s
+2026-05-07 19:32:56,720 - app - INFO -  Generating response suggestion for 396 characters
+2026-05-07 19:32:57,362 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:32:57,363 - app - INFO -  Response suggestion generated in 0.64s
+2026-05-07 19:33:00,026 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:33:00,361 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:33:00,362 - app - INFO -  Transcription completed in 0.35s
+2026-05-07 19:33:00,368 - app - INFO -  Generating summary for 487 characters
+2026-05-07 19:33:00,988 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:33:00,989 - app - INFO -  Summary generated in 0.62s
+2026-05-07 19:33:00,990 - app - INFO -  Generating response suggestion for 487 characters
+2026-05-07 19:33:01,521 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:33:01,522 - app - INFO -  Response suggestion generated in 0.53s
+2026-05-07 19:33:05,021 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:33:05,381 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:33:05,382 - app - INFO -  Transcription completed in 0.37s
+2026-05-07 19:33:05,387 - app - INFO -  Generating summary for 552 characters
+2026-05-07 19:33:06,245 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:33:06,246 - app - INFO -  Summary generated in 0.86s
+2026-05-07 19:33:06,247 - app - INFO -  Generating response suggestion for 552 characters
+2026-05-07 19:33:06,823 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:33:06,824 - app - INFO -  Response suggestion generated in 0.58s
+2026-05-07 19:33:10,027 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:33:10,391 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:33:10,394 - app - INFO -  Transcription completed in 0.38s
+2026-05-07 19:33:10,399 - app - INFO -  Generating summary for 637 characters
+2026-05-07 19:33:12,871 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:33:12,872 - app - INFO -  Summary generated in 2.47s
+2026-05-07 19:33:12,873 - app - INFO -  Generating response suggestion for 637 characters
+2026-05-07 19:33:13,471 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 19:33:13,472 - app - INFO -  Response suggestion generated in 0.60s
+2026-05-07 19:33:13,482 - app - WARNING - Conversion failed: No module named 'pyaudioop', using original
+2026-05-07 19:33:13,741 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/audio/transcriptions "HTTP/1.1 200 OK"
+2026-05-07 19:33:13,742 - app - INFO -  Transcription completed in 0.27s
+2026-05-07 20:17:31,879 - app - INFO -  Starting Nova.AI Backend v2.1.0...
+2026-05-07 20:17:33,223 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-07 20:17:33,234 - app - INFO -  Groq client initialized and tested successfully
+2026-05-07 20:17:33,235 - app - INFO -  Backend initialized successfully in 1.36s

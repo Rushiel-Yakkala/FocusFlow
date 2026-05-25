@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+backend/venv/
+
+# Sensitive environment variables (API keys)
+.env
+backend/.env
+
+# SQLite Database files
+*.db
+backend/*.db
+
+# Python cache files
+**/__pycache__/
+*.pyc
+
+# Local IDE settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

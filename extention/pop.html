@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>FocusFlow Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #080C14;
+      --bg-card: rgba(17, 24, 39, 0.6);
+      --border-glow: rgba(59, 130, 246, 0.15);
+      --text-main: #F8FAFC;
+      --text-muted: #94A3B8;
+      
+      --productive-color: #10B981;
+      --productive-bg: rgba(16, 185, 129, 0.1);
+      
+      --neutral-color: #F59E0B;
+      --neutral-bg: rgba(245, 158, 11, 0.1);
+      
+      --distraction-color: #EF4444;
+      --distraction-bg: rgba(239, 68, 68, 0.1);
+      --accent-color: #3B82F6;
+    }
+
+    body {
+      width: 360px;
+      margin: 0;
+      padding: 16px;
+      font-family: 'Outfit', sans-serif;
+      background: var(--bg-dark);
+      background-image: radial-gradient(circle at 50% -20%, #1E293B 0%, #080C14 80%);
+      color: var(--text-main);
+      box-sizing: border-box;
+      overflow-x: hidden;
+    }
+
+    /* Header Styling */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-logo {
+      font-size: 22px;
+    }
+
+    .brand-name {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #60A5FA, #3B82F6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .dashboard-btn {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-color);
+      background: rgba(59, 130, 246, 0.1);
+      padding: 6px 12px;
+      border-radius: 20px;
+      border: 1px solid rgba(59, 130, 246, 0.2);
+      text-decoration: none;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+
+    .dashboard-btn:hover {
+      background: rgba(59, 130, 246, 0.2);
+      transform: translateY(-1px);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+
+    /* Score Card */
+    .score-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .score-info {
+      max-width: 170px;
+    }
+
+    .score-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin: 0 0 2px 0;
+      letter-spacing: 0.5px;
+    }
+
+    .score-heading {
+      font-size: 20px;
+      font-weight: 800;
+      margin: 0 0 4px 0;
+      letter-spacing: -0.5px;
+    }
+
+    .score-desc {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.3;
+      margin: 0;
+    }
+
+    /* Circular Progress Ring */
+    .progress-ring-container {
+      position: relative;
+      width: 80px;
+      height: 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .progress-ring {
+      transform: rotate(-90deg);
+    }
+
+    .progress-circle-bg {
+      stroke: rgba(255, 255, 255, 0.03);
+    }
+
+    .progress-circle-main {
+      stroke-linecap: round;
+      transition: stroke-dashoffset 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .score-num {
+      position: absolute;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.5px;
+    }
+
+    /* Form Controls */
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin: 0 0 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .input-group {
+      display: flex;
+      gap: 8px;
+    }
+
+    input[type="text"] {
+      flex-grow: 1;
+      background: rgba(0, 0, 0, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 8px 12px;
+      color: var(--text-main);
+      font-family: 'Outfit', sans-serif;
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input[type="text"]:focus {
+      border-color: var(--accent-color);
+    }
+
+    .btn {
+      background: var(--accent-color);
+      color: #FFF;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+      font-family: 'Outfit', sans-serif;
+      transition: all 0.2s;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+      transform: translateY(-1px);
+    }
+
+    /* Pomodoro Timer View */
+    .pomo-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pomo-time {
+      font-size: 28px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.5px;
+    }
+
+    .pomo-controls {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn-pomo-stop {
+      background: var(--distraction-color);
+    }
+
+    /* Custom Rules Card */
+    .rules-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .rules-domain {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      max-width: 140px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .rules-buttons {
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn-rule {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-transform: uppercase;
+    }
+
+    .rule-productive { background: var(--productive-bg); color: var(--productive-color); border-color: rgba(16,185,129,0.2); }
+    .rule-neutral { background: var(--neutral-bg); color: var(--neutral-color); border-color: rgba(245,158,11,0.2); }
+    .rule-distraction { background: var(--distraction-bg); color: var(--distraction-color); border-color: rgba(239,68,68,0.2); }
+
+    .rule-active {
+      box-shadow: 0 0 8px currentColor;
+      border-width: 2px;
+    }
+
+    /* History List */
+    .history-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+      max-height: 140px;
+      overflow-y: auto;
+    }
+
+    .history-item {
+      background: rgba(255, 255, 255, 0.01);
+      border: 1px solid rgba(255, 255, 255, 0.03);
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .item-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+      flex-grow: 1;
+    }
+
+    .item-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-main);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin: 0;
+    }
+
+    .item-url {
+      font-size: 10px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin: 0;
+    }
+
+    /* Badges */
+    .badge {
+      font-size: 9px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 12px;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    .badge-productive { color: var(--productive-color); background: var(--productive-bg); }
+    .badge-neutral { color: var(--neutral-color); background: var(--neutral-bg); }
+    .badge-distraction { color: var(--distraction-color); background: var(--distraction-bg); }
+
+    /* Empty state */
+    .empty-state {
+      padding: 12px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="brand">
+      <span class="brand-logo">🌊</span>
+      <span class="brand-name">FocusFlow</span>
+    </div>
+    <a class="dashboard-btn" id="open-dashboard">
+      📊 Dashboard
+    </a>
+  </div>
+
+  <!-- Focus Score Circular Gauge -->
+  <div class="card score-card">
+    <div class="score-info">
+      <h3 class="score-title">YOUR BRAIN STATE</h3>
+      <h2 class="score-heading" id="score-text">Flow State</h2>
+      <p class="score-desc" id="score-desc">Analyzing web interactions to maintain peak productivity.</p>
+    </div>
+    <div class="progress-ring-container">
+      <svg class="progress-ring" width="76" height="76">
+        <circle class="progress-circle-bg" stroke-width="5" fill="transparent" r="33" cx="38" cy="38"/>
+        <circle class="progress-circle-main" id="progress-circle" stroke-width="5" stroke-linecap="round" fill="transparent" r="33" cx="38" cy="38"/>
+        <defs>
+          <linearGradient id="grad-productive" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#10B981" />
+            <stop offset="100%" stop-color="#059669" />
+          </linearGradient>
+          <linearGradient id="grad-neutral" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#F59E0B" />
+            <stop offset="100%" stop-color="#D97706" />
+          </linearGradient>
+          <linearGradient id="grad-distraction" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#EF4444" />
+            <stop offset="100%" stop-color="#DC2626" />
+          </linearGradient>
+        </defs>
+      </svg>
+      <div class="score-num" id="score-number">100</div>
+    </div>
+  </div>
+
+  <!-- Current Goal Card -->
+  <div class="card">
+    <h3 class="section-title">🎯 Current Focus Goal</h3>
+    <div class="input-group">
+      <input type="text" id="goal-input" placeholder="e.g. Learn React, Write Essay">
+      <button class="btn" id="set-goal-btn">Set</button>
+    </div>
+  </div>
+
+  <!-- Pomodoro Session Card -->
+  <div class="card">
+    <h3 class="section-title">⏱️ Pomodoro Focus Session</h3>
+    <div class="pomo-container">
+      <span class="pomo-time" id="pomo-timer">25:00</span>
+      <div class="pomo-controls">
+        <button class="btn" id="pomo-start-btn">Start</button>
+        <button class="btn btn-pomo-stop" id="pomo-stop-btn" style="display:none;">Stop</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Rules Manager -->
+  <div class="card" id="rules-card">
+    <h3 class="section-title">🛡️ Quick Category Rule</h3>
+    <div class="rules-row">
+      <span class="rules-domain" id="current-domain">domain.com</span>
+      <div class="rules-buttons">
+        <button class="btn-rule rule-productive" id="rule-prod">Prod</button>
+        <button class="btn-rule rule-neutral" id="rule-neut">Neut</button>
+        <button class="btn-rule rule-distraction" id="rule-dist">Dist</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recent Path -->
+  <div class="card">
+    <h3 class="section-title">🐇 Path (Last 5)</h3>
+    <ul class="history-list" id="history-container">
+      <div class="empty-state">No history recorded yet.</div>
+    </ul>
+  </div>
+
+  <!-- Popup Script -->
+  <script src="pop.js"></script>
+</body>
+</html>
